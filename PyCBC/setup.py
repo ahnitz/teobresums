@@ -22,8 +22,7 @@ setup (
     keywords = ['pycbc', 'signal processing', 'gravitational waves'],
     install_requires = ['pycbc'],
     py_modules = ['teobresums'],
-    entry_points = {"pycbc.waveform.td":"teobresums = teobresums:teobresums_td",
-                    "pycbc.waveform.fd":"teobresums = teobresums:teobresums_fd"},
+    entry_points = {"pycbc.waveform.td":"teobresums = teobresums:teobresums_td"},
     classifiers=[
         'Programming Language :: Python',
         'Programming Language :: Python :: 3.6',
