@@ -23,7 +23,7 @@ if not os.path.exists("PyREADME.md"): os.symlink("../README.md", "PyREADME.md")
 eob_sources += glob.glob('lib/*.c')
 
 # Include dirs
-incdirs = [numpy.get_include(), '/usr/include/', 'lib']
+incdirs = [numpy.get_include(), 'lib']
 
 # Libraries
 libs = ['gsl', 'gslcblas', 'm']
